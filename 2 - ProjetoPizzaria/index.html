@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Wanderley Lopes Batista">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CARDÁPIO - PIZZARIA</title>
+</head>
+
+<body text="white" bgcolor="black">
+
+    <center>
+        <img src="IMAGENS/Pizzaria_cabecalho.PNG" width="100%" height="auto" alt="Cabeçalho da Pizzaria">
+    </center>
+
+    <hr>
+
+    <form method="post" action="cadastropizzaria.php">
+
+        <h2><u>TABELA DE PREÇOS:</u></h2>
+
+        <p>
+            PIZZA PEQUENA — R$ 10,00<br>
+            PIZZA MÉDIA — R$ 15,00<br>
+            PIZZA GRANDE — R$ 20,00<br>
+            COCA-COLA — R$ 7,00<br>
+            GUARANÁ — R$ 6,00<br>
+            MATE-COURO — R$ 5,00
+        </p>
+
+        <hr>
+
+        <label for="tipo_pizza">TIPO DE PIZZA:</label><br><br>
+        <select name="tipo_pizza" id="tipo_pizza" required>
+            <option value="">Selecione...</option>
+            <option value="calabresa">Calabresa</option>
+            <option value="moda">Moda</option>
+            <option value="catupiry">Catupiry</option>
+        </select>
+
+        <hr>
+
+        <p><b>TAMANHO DA PIZZA:</b></p>
+
+        <input type="radio" id="pizza_pequena" name="tamanho_pizza" value="pequena">
+        <label for="pizza_pequena">Pequena</label><br>
+
+        <input type="radio" id="pizza_media" name="tamanho_pizza" value="media">
+        <label for="pizza_media">Média</label><br>
+
+        <input type="radio" id="pizza_grande" name="tamanho_pizza" value="grande">
+        <label for="pizza_grande">Grande</label><br>
+
+        <hr>
+
+        <label for="tipo_refrigerante">TIPO DE REFRIGERANTE:</label><br><br>
+        <select name="tipo_refrigerante" id="tipo_refrigerante" required>
+            <option value="">Selecione...</option>
+            <option value="coca-cola">Coca-Cola</option>
+            <option value="guarana">Guaraná</option>
+            <option value="mate-couro">Mate-Couro</option>
+        </select>
+
+        <hr>
+
+        <input type="submit" value="Enviar">
+        <input type="reset" value="Limpar">
+
+    </form>
+
+</body>
+</html>
